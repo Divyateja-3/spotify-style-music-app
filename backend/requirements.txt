@@ -1,0 +1,6 @@
+pyjwt
+flask
+flask-cors
+flask-jwt-extended
+flask-sqlalchemy
+werkzeug
